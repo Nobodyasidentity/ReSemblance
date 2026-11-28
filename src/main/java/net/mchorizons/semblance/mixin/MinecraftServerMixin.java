@@ -6,9 +6,9 @@ import net.minecraft.server.MinecraftServer;
 import org.spongepowered.asm.mixin.Mixin;
 
 @Mixin(MinecraftServer.class)
-public class MinecraftServerMixin implements MinecraftServerInterface {
+public class MinecraftServerMixin implements MinecraftServerInterface{
 	@Override
-	public String getServerModName() {
+	public String getServerModName(){
 		return Config.getServerBrand();
 	}
 }

@@ -5,7 +5,8 @@
 	"name": "Semblance",
 	"description": "A server side mod used to rebrand your server.",
 	"authors": [
-		"EcoBuilder13"
+		"EcoBuilder13",
+		"Nobodyasidentity"
 	],
 	"contact": {
 		"homepage": "https://modrinth.com/mod/semblance",
@@ -23,7 +24,6 @@
 		"semblance.mixins.json"
 	],
 	"depends": {
-		"fabricloader": ">=0.15.11",
-		"minecraft": "1.21.x"
+		"minecraft": ["26.x"]
 	}
 }

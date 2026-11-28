@@ -1,5 +1,5 @@
 package net.mchorizons.semblance;
 
-public interface MinecraftServerInterface {
+public interface MinecraftServerInterface{
     String getServerModName();
 }
